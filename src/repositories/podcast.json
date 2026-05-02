@@ -1,0 +1,29 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "FÁBIO AKITA - Flow #588",
+    "videoId": "4c7pbOxYn_A",
+    "categories": [
+      "tecnologia",
+      "futuro"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": [
+      "saúde",
+      "esporte",
+      "bodybuilder"
+    ]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa - Venus #123",
+    "videoId": "pQSuQmUfS30",
+    "categories": [
+      "humor"
+    ]
+  }
+]
